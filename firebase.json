@@ -5,7 +5,7 @@
     "rewrites": [
       {
         "source": "**",
-        "destination": "/firebase.html"
+        "destination": "/index.html"
       }
     ]
   }

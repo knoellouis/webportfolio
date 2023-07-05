@@ -5,8 +5,8 @@ function App() {
     <div className="App">
       <header className="App-header">
         <h1>
-          My portfolio site is currently under construction. Please come back
-          later.
+          My portfolio site is currently under construction. <br />
+          Please come back later.
         </h1>
       </header>
     </div>
